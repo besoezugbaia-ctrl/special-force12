@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Travel Journal - Exact Replica</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'journal-red': '#F55A5A',
+                        'journal-dark': '#2B283A',
+                        'journal-gray': '#918E9B',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    fontSize: {
+                        'js-title': ['30px', { lineHeight: '36px', fontWeight: '700' }],
+                        'js-meta': ['11px', { lineHeight: '14px', fontWeight: '400', letterSpacing: '0.2em' }],
+                        'js-date': ['11px', { lineHeight: '14px', fontWeight: '700' }],
+                        'js-body': ['11px', { lineHeight: '16px', fontWeight: '400' }],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white min-h-screen text-journal-dark">
+
+    <header class="bg-journal-red p-4 flex justify-center items-center gap-2 text-white shadow-sm">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <span class="text-sm font-medium tracking-tight">my travel journal.</span>
+    </header>
+
+    <main class="max-w-[550px] mx-auto pt-[45px] px-8 md:px-0 space-y-[36px]">
+
+        <article class="flex flex-col md:flex-row gap-6 items-start md:items-center">
+            <img src="https://images.unsplash.com/photo-1578271887552-5ac3a72752bc?q=80&w=400&auto=format&fit=crop" 
+                 alt="Mount Fuji" 
+                 class="w-full md:w-[125px] h-[168px] object-cover rounded-[5px] shrink-0">
+            
+            <div class="flex-1 md:pt-[10px]">
+                <div class="flex items-center gap-1.5 text-js-meta uppercase mb-[8px]">
+                    <svg class="text-journal-red" xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span class="font-normal text-journal-dark">Japan</span>
+                    <a href="#" class="ml-[10px] text-journal-gray underline lowercase tracking-normal hover:text-journal-dark transition">View on Google Maps</a>
+                </div>
+                
+                <h2 class="text-js-title text-journal-dark mb-[18px]">Mount Fuji</h2>
+                
+                <p class="text-js-date text-journal-dark mb-[10px]">12 Jan, 2021 - 24 Jan, 2021</p>
+                <p class="text-js-body text-journal-dark font-normal">Mount Fuji is the tallest mountain in Japan, standing at 3,776 meters (12,380 feet). Mount Fuji is the single most popular tourist site in Japan, for both Japanese and foreign tourists.</p>
+            </div>
+        </article>
+
+        <hr class="border-gray-100">
+
+        <article class="flex flex-col md:flex-row gap-6 items-start md:items-center">
+            <img src="https://images.unsplash.com/photo-1590710260384-e67c82703a89?q=80&w=400&auto=format&fit=crop" 
+                 alt="Sydney Opera House" 
+                 class="w-full md:w-[125px] h-[168px] object-cover rounded-[5px] shrink-0">
+            
+            <div class="flex-1 md:pt-[10px]">
+                <div class="flex items-center gap-1.5 text-js-meta uppercase mb-[8px]">
+                    <svg class="text-journal-red" xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span class="font-normal text-journal-dark">Australia</span>
+                    <a href="#" class="ml-[10px] text-journal-gray underline lowercase tracking-normal hover:text-journal-dark transition">View on Google Maps</a>
+                </div>
+                
+                <h2 class="text-js-title text-journal-dark mb-[18px]">Sydney Opera House</h2>
+                
+                <p class="text-js-date text-journal-dark mb-[10px]">27 May, 2021 - 8 Jun, 2021</p>
+                <p class="text-js-body text-journal-dark font-normal">The Sydney Opera House is a multi-venue performing arts centre in Sydney. Located on the banks of the Sydney Harbour, it is often regarded as one of the 20th century's most famous and distinctive buildings.</p>
+            </div>
+        </article>
+
+        <hr class="border-gray-100">
+
+        <article class="flex flex-col md:flex-row gap-6 items-start md:items-center">
+            <img src="https://images.unsplash.com/photo-1618212629737-14e4b52df380?q=80&w=400&auto=format&fit=crop" 
+                 alt="Geirangerfjord" 
+                 class="w-full md:w-[125px] h-[168px] object-cover rounded-[5px] shrink-0">
+            
+            <div class="flex-1 md:pt-[10px]">
+                <div class="flex items-center gap-1.5 text-js-meta uppercase mb-[8px]">
+                    <svg class="text-journal-red" xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span class="font-normal text-journal-dark">Norway</span>
+                    <a href="#" class="ml-[10px] text-journal-gray underline lowercase tracking-normal hover:text-journal-dark transition">View on Google Maps</a>
+                </div>
+                
+                <h2 class="text-js-title text-journal-dark mb-[18px]">Geirangerfjord</h2>
+                
+                <p class="text-js-date text-journal-dark mb-[10px]">01 Oct, 2021 - 18 Nov, 2021</p>
+                <p class="text-js-body text-journal-dark font-normal">The Geiranger Fjord is a fjord in the Sunnmøre region of Møre og Romsdal county, Norway. It is located entirely in the Stranda Municipality.</p>
+            </div>
+        </article>
+
+        <div class="h-[40px]"></div>
+
+    </main>
+
+</body>
+</html>
